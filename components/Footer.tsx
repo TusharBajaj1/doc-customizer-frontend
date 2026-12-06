@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ConsentLink from "@/components/ConsentLink";
+import PoweredBy from "@/components/PoweredBy";
 import { SITE_NAME, TOOLS } from "@/lib/tools";
 
 export default function Footer() {
@@ -27,6 +28,12 @@ export default function Footer() {
             <ConsentLink />
             <li><a href="https://github.com/TusharBajaj1/doc-customizer-frontend" className="hover:text-brand-600">Source on GitHub</a></li>
           </ul>
+        </div>
+      </div>
+      <div className="border-t-2 border-ink/10 dark:border-slate-700">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4">
+          <p className="text-xs text-slate-500 dark:text-slate-400">&copy; {new Date().getFullYear()} {SITE_NAME}</p>
+          <PoweredBy size="md" />
         </div>
       </div>
     </footer>
